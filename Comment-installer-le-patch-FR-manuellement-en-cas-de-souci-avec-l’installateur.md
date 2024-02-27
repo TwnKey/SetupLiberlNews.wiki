@@ -6,16 +6,18 @@ Pour commencer, si vous prévoyez d'installer le mod qui rajoute les voix de la 
 En premier, récupérez cet installateur : 
 https://github.com/chyyran/skyinstaller/releases/tag/1.4.0
 En choisissant la version appropriée selon votre système d'exploitation).
+
 <p align="center">
-<img src="![image](https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/5ba0e9ef-154a-4504-a354-dfb6e3c3a53a) width="500" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/5ba0e9ef-154a-4504-a354-dfb6e3c3a53a" width="500" height="auto">
 </p>
+
 Sélectionnez Trails in the Sky FC
 <p align="center">
-<img src="![image](https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/ae3a08a6-e471-43ae-8e8d-307a4c934a57) width="500" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/ae3a08a6-e471-43ae-8e8d-307a4c934a57" width="500" height="auto">
 </p>
 Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 <p align="center">
-<img src="![image](https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/8fe3b549-5bb2-4e5d-b30e-63ac15161370) width="500" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/8fe3b549-5bb2-4e5d-b30e-63ac15161370" width="500" height="auto">
 </p>
 ## Installation de la traduction
 ### Obligatoire pour tout système d’exploitation :
