@@ -1,7 +1,7 @@
 Le patch consiste principalement en deux éléments : la traduction (on voit mal comment s’en passer) et les voix (elles, sont optionnelles). Une étape supplémentaire est à ajouter si on installe sur Steam Deck ou un autre système d’exploitation que Windows.
 
 ## Installation du patch des voix
-Pour commencer, si vous prévoyez d'installer le mod qui rajoute les voix de la version évolution, il est recommandé de démarrer avec son installation avant de faire celle du patch de traduction.
+Pour commencer, si vous prévoyez d'installer le mod qui rajoute les voix de la version évolution, il est obligatoire de démarrer avec son installation avant de faire celle du patch de traduction.
 
 En premier, récupérez cet [installateur](https://github.com/chyyran/skyinstaller/releases/tag/1.4.0), en choisissant la version appropriée selon votre système d'exploitation.
 
