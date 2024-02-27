@@ -32,7 +32,7 @@ L’extraire à la racine du jeu (typiquement pour Windows dans le dossier <code
 </p>
 
 
-<h3> Obligatoire pour le Steam Deck/autres OS que Windows <h3>
+<h3> Obligatoire pour le Steam Deck/autres OS que Windows </h3>
 Pour les OS autres que Windows, c'est la dll système <code>dinput8.dll</code> qui est lancée au démarrage du jeu, et non notre dll custom. Pour dire à Steam de lancer le jeu avec notre dll, il faut se rendre dans les options de lancement de Steam et entrer la commande <code>WINEDLLOVERRIDES="dinput8=n,b" %command%</code>
 
 ![tuto launch options](https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/f17052a3-c252-4b89-a306-b39ab5fafe50)
