@@ -3,12 +3,10 @@ Le patch consiste principalement en deux éléments : la traduction (on voit mal
 ## Installation du patch des voix
 Pour commencer, si vous prévoyez d'installer le mod qui rajoute les voix de la version évolution, il est recommandé de démarrer avec son installation avant de faire celle du patch de traduction.
 
-En premier, récupérez cet installateur : 
-https://github.com/chyyran/skyinstaller/releases/tag/1.4.0
-En choisissant la version appropriée selon votre système d'exploitation).
+En premier, récupérez cet [installateur](https://github.com/chyyran/skyinstaller/releases/tag/1.4.0), en choisissant la version appropriée selon votre système d'exploitation.
 
 <p align="center">
-<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/5ba0e9ef-154a-4504-a354-dfb6e3c3a53a" width="500" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/5ba0e9ef-154a-4504-a354-dfb6e3c3a53a" width="300" height="auto">
 </p>
 
 Sélectionnez Trails in the Sky FC
@@ -19,7 +17,8 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/8fe3b549-5bb2-4e5d-b30e-63ac15161370" width="500" height="auto">
 </p>
-## Installation de la traduction
+
+<h2> Installation de la traduction </h2>
 ### Obligatoire pour tout système d’exploitation :
 Premièrement, récupérer le zip contenant les fichiers du patch > [ici](".") <.\
 Son contenu doit correspondre à peu près à ceci : 
