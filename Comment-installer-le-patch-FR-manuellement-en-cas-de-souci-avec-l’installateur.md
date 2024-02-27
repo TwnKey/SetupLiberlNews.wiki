@@ -19,7 +19,7 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 </p>
 
 <h2> Installation de la traduction </h2>
-<h3> Obligatoire pour tout système d’exploitation<h3>
+<h3> Obligatoire pour tout système d’exploitation</h3>
 Premièrement, récupérer le zip contenant les fichiers du patch > [ici](".") <.\
 Son contenu doit correspondre à peu près à ceci : 
 <p align="center">
