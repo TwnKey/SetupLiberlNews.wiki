@@ -20,12 +20,14 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 
 <h2> Installation de la traduction </h2>
 <h3> Obligatoire pour tout système d’exploitation</h3>
-Premièrement, récupérer le zip contenant les fichiers du patch > [ici](".") <.\
+
+Premièrement, récupérez le zip contenant les fichiers du patch > [ici](".") <.
+
 Son contenu doit correspondre à peu près à ceci : 
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/42f45b03-b2e2-493a-a542-e7ca10c082b9" width="500" height="auto">
 </p>
-L’extraire à la racine du jeu (typiquement pour Windows dans le dossier <code>C:\Program Files (x86)\Steam\steamapps\common\Trails in the Sky FC</code> pour Steam, <code>C:\GOG Games\Trails in the Sky FC</code> pour GOG, et de manière générale dans le dossier contenant le fichier <code>ed6_win.exe</code>).
+Extrayez le à la racine du jeu (typiquement pour Windows dans le dossier <code>C:\Program Files (x86)\Steam\steamapps\common\Trails in the Sky FC</code> pour Steam, <code>C:\GOG Games\Trails in the Sky FC</code> pour GOG, et de manière générale dans le dossier contenant le fichier <code>ed6_win.exe</code>).
 
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/fe275afc-5735-4c25-a39f-6992169ee227" width="500" height="auto">
