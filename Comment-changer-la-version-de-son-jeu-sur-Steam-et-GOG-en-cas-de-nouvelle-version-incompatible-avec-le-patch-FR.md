@@ -1,4 +1,4 @@
-Trails in the Sky FC est un jeu qui est régulièrement mis à jour (pour un intérêt discutable) et se faisant la compatibilité du patch est remise en question à chacune de ces mises à jour. Si vous lancez le jeu après une de ces mises à jour, une fenêtre apparaîtra vous indiquant de revenir à une version antérieure du jeu en cas de problème.
+Trails in the Sky FC est un jeu qui est régulièrement mis à jour (pour un intérêt discutable) et se faisant la compatibilité du patch, ainsi que celle du mod des voix, est remise en question à chacune de ces mises à jour. Si vous lancez le jeu après l'avoir mis à jour, une fenêtre apparaîtra vous indiquant de revenir à une version antérieure du jeu en cas de problème.
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/e1f7dd1b-675f-4a37-94ff-7ff49c8ba0e5" width="300" height="auto">
 </p>
