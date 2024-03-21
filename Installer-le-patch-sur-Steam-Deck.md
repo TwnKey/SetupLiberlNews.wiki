@@ -10,8 +10,12 @@ Et enfin, basculer en mode bureau :
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/56624079-a8a4-484a-b62d-eb258b0aa8af" width="400" height="auto">
 </p>
 
-## Installer protontricks
-Ouvrir le store, par défaut à gauche de la barre des tâches, puis taper "protontricks" et enfin cliquer sur "Installer".
+## Installer "protontricks"
+Ouvrir le store, par défaut à gauche de la barre des tâches,
+<p align="center">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/15f36fea-358d-4088-b2b1-fb97992446aa" width="500" height="auto">
+</p>
+ puis taper "protontricks" et enfin cliquer sur "Installer".
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/53c436bc-d497-4276-bf6e-06b141dd434a" width="500" height="auto">
 </p>
