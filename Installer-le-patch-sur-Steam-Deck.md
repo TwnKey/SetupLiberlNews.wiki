@@ -1,12 +1,24 @@
-Dans un premier temps, quelques pointeurs avant qu'un meilleur guide soit publié : 
 ## Passer en mode bureau 
+Presser le bouton "STEAM" pour afficher un premier menu, puis sélectionner Marche/arrêt.
+<p align="center">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/7c6dc822-e92b-4047-bacc-bb645b39316a" width="400" height="auto">
+</p>
+
+Et enfin, basculer en mode bureau :
+
+<p align="center">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/56624079-a8a4-484a-b62d-eb258b0aa8af" width="400" height="auto">
+</p>
+
 ## Installer protontricks
 Ouvrir le store, par défaut à gauche de la barre des tâches, puis taper "protontricks" et enfin cliquer sur "Installer".
 <p align="center">
-<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/53c436bc-d497-4276-bf6e-06b141dd434a" width="600" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/53c436bc-d497-4276-bf6e-06b141dd434a" width="500" height="auto">
 </p>
 
 ## Lancer l'installateur en double cliquant dessus
-(Je ne vous fais pas un dessin)
+<p align="center">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/16b75388-0a8e-4efa-953e-b681876cec8f" width="500" height="auto">
+</p>
 ## Choisir avec quel proton lancer l'installateur (prendre Trails in the Sky)
 ## L'exe se lance, il ne reste plus qu'à installer le patch
