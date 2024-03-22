@@ -22,9 +22,13 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 <h3> Obligatoire pour tout système d’exploitation</h3>
 Deux possibilités, soit passer par l'installateur de secours, soit manuellement avec le zip contenant les fichiers du patch. 
 <h4>Installateur de secours</h4>
-L'installateur de secours est disponible [ici](https://github.com/Schneitizel/SetupLiberlNews/releases/download/v1.0.0/ED6_FR_setup.exe)
+L'installateur de secours est disponible <a href="https://github.com/Schneitizel/SetupLiberlNews/releases/download/v1.0.0/ED6_FR_setup.exe">ici</a>. Lancer l'exe et cliquer sur suivant en acceptant les options par défaut (bien veiller à quand même vérifier que le patch s'installe à la racine de son jeu).
+<p align="center">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/a0ffc4fa-b2a8-4456-92b4-15cb45667221" width="500" height="auto">
+</p>
+Une fois l'installation terminée, vous pouvez vous arrêter là.
 <h4>Zip du patch</h4>
-Premièrement, récupérez le zip contenant les fichiers du patch > [ici](https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link) <.
+Pour la méthode manuelle, premièrement, récupérez le zip contenant les fichiers du patch > [ici](https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link) <.
 
 Son contenu doit correspondre à peu près à ceci : 
 <p align="center">
