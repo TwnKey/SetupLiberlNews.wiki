@@ -1,3 +1,9 @@
+Deux méthodes existent, "par Steam" et "par "protontricks".
+
+Celle recommandée est "par Steam".
+
+Les deux méthodes commencent de la même façon : 
+
 ## Passer en mode bureau 
 Presser le bouton "STEAM" pour afficher un premier menu, puis sélectionner Marche/arrêt.
 <p align="center">
@@ -10,6 +16,10 @@ Et enfin, basculer en mode bureau :
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/56624079-a8a4-484a-b62d-eb258b0aa8af" width="400" height="auto">
 </p>
 
+# Méthode "par Steam"
+
+
+# Méthode "par protontricks"
 ## Installer "protontricks"
 Ouvrir le store, par défaut à gauche de la barre des tâches,
 <p align="center">
