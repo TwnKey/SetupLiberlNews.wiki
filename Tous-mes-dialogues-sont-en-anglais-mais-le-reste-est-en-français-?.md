@@ -1,0 +1,1 @@
+Dans ce cas, il y a fort à parier que le coupable soit une installation précédente du mod des voix. Pour résoudre ce problème, se rendre dans le dossier du jeu, puis aller dans "voice", et supprimer le dossier "scena". 
