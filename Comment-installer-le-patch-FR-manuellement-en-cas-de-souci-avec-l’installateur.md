@@ -21,7 +21,7 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 <h2> Installation de la traduction </h2>
 <h3> Obligatoire pour tout système d’exploitation</h3>
 
-Premièrement, récupérez le zip contenant les fichiers du patch > [ici](".") <.
+Premièrement, récupérez le zip contenant les fichiers du patch > [ici](https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link) <.
 
 Son contenu doit correspondre à peu près à ceci : 
 <p align="center">
