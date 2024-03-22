@@ -2,7 +2,6 @@ Se rendre dans le dossier du jeu et lancer l'outil de configuration "Config_dx9.
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/c5495d9d-5f69-4b83-84a9-cefe2d6052c4" width="300" height="auto">
 </p>
-![image]()
 Ensuite, repasser les paramètres à leur valeur par défaut
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/e3e74f87-4d04-4df8-a7a1-70310b210bd5" width="300" height="auto">
