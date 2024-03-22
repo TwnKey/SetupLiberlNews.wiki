@@ -8,6 +8,6 @@ Ensuite, repasser les paramètres à leur valeur par défaut
 </p>
 Et pour finir mettre une résolution adéquate :
 <p align="center">
-<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/97f82f27-a535-43e0-91e8-8ed02c4c9b01" width="500" height="auto">
+<img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/97f82f27-a535-43e0-91e8-8ed02c4c9b01" width="400" height="auto">
 </p>
 Enfin, lancer le jeu.
