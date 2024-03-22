@@ -29,7 +29,9 @@ Puis sélectionner le .exe de l'installateur ("Installateur du Liberl News.exe")
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/07536f28-e209-4a4d-a492-be6cb5a9a902" width="500" height="auto">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/4d0d2220-9a10-43b1-b7e1-3f000c498eca" width="500" height="auto">
 </p>
+
 ## Forcer la compatibilité
+
 Une fois l'installateur présent dans votre bibliothèque, cliquer droit dessus pour ouvrir ses propriétés.
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/6d1cb7cb-4b8f-41c5-83d1-b4bbfb605397" width="500" height="auto">
@@ -39,7 +41,9 @@ C'est terminé !
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/f80fbcf8-5ff2-4aea-9396-445f6ac533a9" width="500" height="auto">
 </p>
+
 # Méthode "par protontricks"
+
 ## Installer "protontricks"
 Ouvrir le store, par défaut à gauche de la barre des tâches,
 <p align="center">
