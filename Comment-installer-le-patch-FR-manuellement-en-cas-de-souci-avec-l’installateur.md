@@ -20,7 +20,10 @@ Puis cliquez sur "Install" et patientez jusqu'à la fin de l'installation.
 
 <h2> Installation de la traduction </h2>
 <h3> Obligatoire pour tout système d’exploitation</h3>
-
+Deux possibilités, soit passer par l'installateur de secours, soit manuellement avec le zip contenant les fichiers du patch. 
+<h4>Installateur de secours</h4>
+L'installateur de secours est disponible [ici](https://github.com/Schneitizel/SetupLiberlNews/releases/download/v1.0.0/ED6_FR_setup.exe)
+<h4>Zip du patch</h4>
 Premièrement, récupérez le zip contenant les fichiers du patch > [ici](https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link) <.
 
 Son contenu doit correspondre à peu près à ceci : 
