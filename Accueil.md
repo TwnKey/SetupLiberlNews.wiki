@@ -3,6 +3,7 @@
 * ### [Installer le patch sur Steam Deck](https://github.com/Schneitizel/SetupLiberlNews/wiki/Installer-le-patch-sur-Steam-Deck)
 * ### [Changer sa version du jeu avec Steam et GOG si patch incompatible](https://github.com/Schneitizel/SetupLiberlNews/wiki/Comment-changer-la-version-de-son-jeu-sur-Steam-et-GOG-en-cas-de-nouvelle-version-incompatible-avec-le-patch-FR)
 * ### [Tous mes dialogues sont en anglais mais le reste est en français ?](https://github.com/Schneitizel/SetupLiberlNews/wiki/Tous-mes-dialogues-sont-en-anglais-mais-le-reste-est-en-fran%C3%A7ais-%3F)
+* ### [Baisser le volume des voix du mod des voix EVO](https://github.com/Schneitizel/SetupLiberlNews/wiki/Baisser-le-volume-des-voix-du-mod-des-voix-EVO)
 * ### [Mon jeu ne démarre pas ou crash au lancement](https://github.com/Schneitizel/SetupLiberlNews/wiki/Mon-jeu-ne-d%C3%A9marre-pas-ou-crash-au-lancement)
 
 
