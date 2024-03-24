@@ -28,7 +28,7 @@ L'installateur de secours est disponible <a href="https://github.com/Schneitizel
 </p>
 Une fois l'installation terminée, vous pouvez vous arrêter là.
 <h4>Zip du patch</h4>
-Pour la méthode manuelle, premièrement, récupérez le zip contenant les fichiers du patch > [ici](https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link) <.
+Pour la méthode manuelle, premièrement, récupérez le zip contenant les fichiers du patch > <a href="https://drive.google.com/file/d/10S4PdFWsMYtOsiYhXqbEdgcwikDNsI7b/view?usp=drive_link">ici</a> <.
 
 Son contenu doit correspondre à peu près à ceci : 
 <p align="center">
