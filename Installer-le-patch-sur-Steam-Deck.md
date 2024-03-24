@@ -16,7 +16,7 @@ Ensuite, deux méthodes existent, "par Steam" et "par "protontricks".
 
 Celle recommandée est "par Steam".
 
-# Méthode "par Steam"
+# Méthode 1 : "par Steam"
 
 ## Ajouter l'installateur sur Steam
 Dans Steam, cliquer en bas à gauche sur "Ajouter un jeu non Steam".
@@ -37,12 +37,13 @@ Une fois l'installateur présent dans votre bibliothèque, cliquer droit dessus 
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/6d1cb7cb-4b8f-41c5-83d1-b4bbfb605397" width="500" height="auto">
 </p>
 Puis, dans l'onglet Compatibilité, sélectionner "Proton Experimental".
-C'est terminé ! 
+
 <p align="center">
 <img src="https://github.com/Schneitizel/SetupLiberlNews/assets/69110695/f80fbcf8-5ff2-4aea-9396-445f6ac533a9" width="500" height="auto">
 </p>
 
-# Méthode "par protontricks"
+C'est terminé ! 
+# Méthode 2 : "par protontricks"
 
 ## Installer "protontricks"
 Ouvrir le store, par défaut à gauche de la barre des tâches,
